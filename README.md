@@ -23,8 +23,8 @@ I built [Pacer](https://pacer.proshik.com) to calculate running pace and race sp
 ### Latest releases
 
 <!-- releases:start -->
+- Dec 13, 2026　[krill v0.19.0](https://github.com/proshik/krill/releases/tag/v0.19.0)
 - Dec 12, 2026　[pochitushki v0.5.4](https://github.com/proshik/pochitushki/releases/tag/v0.5.4)
-- Nov 28, 2026　[krill v0.18.0](https://github.com/proshik/krill/releases/tag/v0.18.0)
 - Nov 28, 2026　[guild v0.1.0](https://github.com/proshik/guild/releases/tag/v0.1.0)
 - Nov 26, 2026　[devdeck v0.25.0](https://github.com/proshik/devdeck/releases/tag/v0.25.0)
 - Nov 25, 2026　[revust v0.1.10](https://github.com/proshik/revust/releases/tag/v0.1.10)
